@@ -1,0 +1,15 @@
+[
+  {
+    "keyword": "BOT",
+    "posts": [],
+    "message": "Ahoj, tady je návod, jak si postavit vlastní ManyChat zdarma:",
+    "link": "https://tvuj-web.cz/navod",
+    "public_reply": "Poslal jsem ti to do zpráv"
+  },
+  {
+    "keyword": "NAVOD",
+    "posts": ["ID_PRISPEVKU"],
+    "message": "Tady je slíbený návod:",
+    "link": "https://tvuj-web.cz/navod"
+  }
+]
