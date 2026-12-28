@@ -1,6 +1,6 @@
 # Vlastní ManyChat zdarma
 
-Někdo ti pod Instagram nebo Facebook příspěvek napíše slovo (třeba BOT) a bot mu sám pošle do zpráv odkaz. Stejně jako ManyChat, jen bez měsíčního poplatku a pod tvou kontrolou.
+Někdo ti pod Instagram nebo Facebook příspěvek napíše slovo (třeba BOT) a bot mu sám pošle do zpráv odkaz. Funguje to jako ManyChat, jen neplatíš žádný měsíční poplatek a všechno máš u sebe.
 
 - jeden soubor `bot.js`, žádné balíčky, stačí Node 18+
 - slova a odkazy nastavuješ v `rules.json`
@@ -33,10 +33,10 @@ Otevři Claude Code (nebo Claude s přístupem k prohlížeči), zkopíruj mu ce
 
 Velikost písmen ani diakritika nehraje roli, slovo musí být celé („robot“ nespustí BOT).
 
-## Co tahle verze neumí
+## Chceš víc?
 
-Tohle je základ, který prostě funguje. Moje vlastní verze navíc sbírá e-maily, sama píše návody ke každému novému videu, odpovídá na zprávy přes AI a dohání komentáře, které Meta nepošle.
+Tohle je základní verze. Ta moje navíc sbírá e-maily, sama napíše návod ke každému novému videu a lidem ve zprávách odpovídá přes AI.
 
-**Jak takové systémy stavím krok za krokem, se ukazuje v mé AI komunitě:** https://www.skool.com/ai-automatizace-czsk-1552/about
+Přesně takové nástroje si s AI stavíme v mojí komunitě AI Automatizace CZ/SK. Najdeš tam hotové šablony, postupy krok za krokem a když se něco zasekne, napíšeš přímo mně.
 
-Tam jsou šablony, postupy a přímý přístup ke mně, když se něco zasekne.
+Připoj se tady: https://www.skool.com/ai-automatizace-czsk-1552/about
